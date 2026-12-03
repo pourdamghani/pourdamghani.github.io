@@ -44,7 +44,7 @@ templateEngineOverride: njk
         </g>
       </svg>
       <div class="home-portrait__frame">
-        <img src="/images/profile.png" alt="Arash Pourdamghani" width="586" height="578">
+        <img src="/images/{{ metadata.author.avatar }}" alt="Arash Pourdamghani" width="590" height="590">
       </div>
       <nav class="home-profile-links" aria-label="Academic and social profiles">
         <a href="{{ metadata.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar"><img src="/assets/images/social/googlescholar.svg" alt="" width="20" height="20"></a>
