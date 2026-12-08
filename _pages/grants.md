@@ -17,7 +17,7 @@ author_profile: true
 <div class="grant-list">
   <article class="grant-entry">
     <span class="grant-entry__year">2026</span>
-    <h3>BeeFAIRChain Praxis-Sprint, as part of DATIpilot BioBlock Innovationscommunity, funded by Federal Ministry for Research, Technology and Space (BMFTR) in Germany (with ISW of the University of Stuttgart).</h3>
+    <h3>Federal Ministry for Research, Technology and Space (BMFTR) in Germany, BeeFAIRChain (grant 03DPC0114A), Praxis-Sprint, part of DATIpilot BioBlock Innovationscommunity, 2026-2027 (with ISW of the University of Stuttgart)</h3>
   </article>
   
   <article class="grant-entry">
