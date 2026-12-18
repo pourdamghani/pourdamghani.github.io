@@ -28,6 +28,22 @@ author_profile: true
 
 <div class="supervision-list">
   <article class="supervision-entry">
+    <div class="supervision-entry__meta"><span>2027</span><span>MSc</span></div>
+    <div class="supervision-entry__body">
+      <h3>Baki Berkay Uzel</h3>
+      <p>Design &amp; Analysis of A Blockchain-Based Platform for Agentic Collaborative Research</p>
+    </div>
+  </article>
+
+  <article class="supervision-entry">
+    <div class="supervision-entry__meta"><span>2027</span><span>BSc</span></div>
+    <div class="supervision-entry__body">
+      <h3>Lukas Alexander Mittelstedt</h3>
+      <p>Towards Fast &amp; Congestion-Optimized Consistent Network Updates</p>
+    </div>
+  </article>
+
+  <article class="supervision-entry">
     <div class="supervision-entry__meta"><span>2026</span><span>BSc</span><span>TU Berlin</span></div>
     <div class="supervision-entry__body">
       <h3>Eren Kayakiran</h3>
