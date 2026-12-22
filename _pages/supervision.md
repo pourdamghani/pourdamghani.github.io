@@ -19,7 +19,7 @@ author_profile: true
   <div class="topic-selector__options" role="group" aria-label="Supervision groups">
     <button type="button" class="topic-selector__button is-active" data-supervision-group="all" aria-pressed="true">All Students</button>
     <button type="button" class="topic-selector__button" data-supervision-group="theses" aria-pressed="false">Thesis Supervision</button>
-    <button type="button" class="topic-selector__button" data-supervision-group="interns" aria-pressed="false">Research interns</button>
+    <button type="button" class="topic-selector__button" data-supervision-group="interns" aria-pressed="false">Research Interns</button>
   </div>
 </div>
 
@@ -142,11 +142,11 @@ author_profile: true
 </section>
 
 <section class="research-section people-list-section filterable-supervision-section" data-supervision-section="interns">
-<h2>Research interns</h2>
+<h2>Research Interns</h2>
 
 <div class="supervision-list">
   <article class="supervision-entry">
-    <div class="supervision-entry__meta"><span>2023-2026</span><span>TU Berlin</span></div>
+    <div class="supervision-entry__meta"><span>2023-26</span><span>TU Berlin</span></div>
     <div class="supervision-entry__body">
       <h3>Bahar Oveisgharan</h3>
       <p>Masters at York University</p>
