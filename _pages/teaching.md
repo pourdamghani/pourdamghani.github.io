@@ -12,22 +12,6 @@ author_profile: true
 
 <div class="supervision-list">
   <article class="supervision-entry">
-    <div class="supervision-entry__meta"><span>2024-2025</span><span>Lecturer</span></div>
-    <div class="supervision-entry__body">
-      <h3>AI/ML in Networked Systems Seminar</h3>
-      <p>TU Berlin, Germany</p>
-    </div>
-  </article>
-
-  <article class="supervision-entry">
-    <div class="supervision-entry__meta"><span>2023-2025</span><span>Lecturer</span></div>
-    <div class="supervision-entry__body">
-      <h3>Advanced Topics in Networked and Distributed Systems Seminar</h3>
-      <p>TU Berlin, Germany</p>
-    </div>
-  </article>
-
-  <article class="supervision-entry">
     <div class="supervision-entry__meta"><span>2022-Present</span><span>Tutor &amp; Guest lecture</span></div>
     <div class="supervision-entry__body">
       <h3>Algorithms for Networked Systems</h3>
@@ -39,6 +23,22 @@ author_profile: true
     <div class="supervision-entry__meta"><span>2022-Present</span><span>Lecturer</span></div>
     <div class="supervision-entry__body">
       <h3>Cryptocurrency and Blockchain Networks Seminar</h3>
+      <p>TU Berlin, Germany</p>
+    </div>
+  </article>
+
+  <article class="supervision-entry">
+    <div class="supervision-entry__meta"><span>2024-2025</span><span>Lecturer</span></div>
+    <div class="supervision-entry__body">
+      <h3>AI/ML in Networked Systems Seminar</h3>
+      <p>TU Berlin, Germany</p>
+    </div>
+  </article>
+
+  <article class="supervision-entry">
+    <div class="supervision-entry__meta"><span>2023-2025</span><span>Lecturer</span></div>
+    <div class="supervision-entry__body">
+      <h3>Advanced Topics in Networked and Distributed Systems Seminar</h3>
       <p>TU Berlin, Germany</p>
     </div>
   </article>
