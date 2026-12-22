@@ -20,16 +20,23 @@ author_profile: true
   </article>
 
   <article class="service-card">
-    <h3>Reviewer</h3>
+    <h3>Reviewer — Conferences</h3>
     <div class="service-tags">
       <span>DISC 2026</span>
-      <span>TON 2026</span>
-      <span>TOPS 2026</span>
-      <span>TON 2025</span>
       <span>DLT 2025</span>
-      <span>TON 2024</span>
       <span>SIROCCO 2023</span>
-      <span>ITU J-FET on Intelligent Surfaces 2022</span>
+    </div>
+  </article>
+
+  <article class="service-card service-card--wide">
+    <h3>Reviewer — Journals</h3>
+    <div class="service-tags">
+      <span>IEEE Transactions on Computational Social Systems 2026</span>
+      <span>IEEE/ACM Transactions on Networking 2026</span>
+      <span>ACM Transactions on Privacy and Security 2026</span>
+      <span>IEEE/ACM Transactions on Networking 2025</span>
+      <span>IEEE/ACM Transactions on Networking 2024</span>
+      <span>ITU Journal on Future and Evolving Technologies on Intelligent Surfaces 2022</span>
       <span>ACM Computing Surveys 2020</span>
     </div>
   </article>
