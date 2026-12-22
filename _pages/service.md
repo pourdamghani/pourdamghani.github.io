@@ -10,7 +10,7 @@ author_profile: true
 <h2>Academic Service</h2>
 
 <div class="service-grid">
-  <article class="service-card">
+  <article class="service-card service-card--wide">
     <h3>PC Member</h3>
     <div class="service-tags">
       <span>FC CAAW 2026</span>
@@ -19,32 +19,33 @@ author_profile: true
     </div>
   </article>
 
-  <article class="service-card">
-    <h3>Reviewer — Conferences</h3>
-    <div class="service-tags">
-      <span>DISC 2026</span>
-      <span>DLT 2025</span>
-      <span>SIROCCO 2023</span>
-    </div>
-  </article>
-
   <article class="service-card service-card--wide">
     <h3>Reviewer — Journals</h3>
-    <div class="service-tags">
-      <span>IEEE Transactions on Computational Social Systems 2026</span>
-      <span>IEEE/ACM Transactions on Networking 2026</span>
-      <span>ACM Transactions on Privacy and Security 2026</span>
-      <span>IEEE/ACM Transactions on Networking 2025</span>
-      <span>IEEE/ACM Transactions on Networking 2024</span>
-      <span>ITU Journal on Future and Evolving Technologies on Intelligent Surfaces 2022</span>
-      <span>ACM Computing Surveys 2020</span>
-    </div>
+    <table class="service-journals" role="presentation">
+      <tbody>
+        <tr>
+          <td>IEEE Transactions on Computational Social Systems (TCSS)</td>
+          <td>IEEE/ACM Transactions on Networking (TON)</td>
+        </tr>
+        <tr>
+          <td>ACM Transactions on Privacy and Security (TOPS)</td>
+          <td>ITU Journal on Future and Evolving Technologies (ITU J-FET) — Intelligent Surfaces</td>
+        </tr>
+        <tr>
+          <td>ACM Computing Surveys (CSUR)</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
   </article>
 
   <article class="service-card service-card--wide">
-    <h3>Subreviewer</h3>
+    <h3>Reviewer — Conferences</h3>
     <div class="service-tags">
+      <span>AAMAS 2027</span>
       <span>INFOCOM 2027</span>
+      <span>DISC 2026</span>
+      <span>DLT 2025</span>
       <span>CCS 2025</span>
       <span>SIROCCO 2025</span>
       <span>SIGMETRICS 2025</span>
@@ -55,6 +56,7 @@ author_profile: true
       <span>SIGMETRICS 2024</span>
       <span>DSN 2024</span>
       <span>NSDI 2024</span>
+      <span>SIROCCO 2023</span>
       <span>PODC 2023</span>
       <span>SPAA 2023</span>
       <span>NSDI 2023</span>

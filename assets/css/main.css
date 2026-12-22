@@ -1610,6 +1610,48 @@ button::-moz-focus-inner {
   line-height: 1.35;
 }
 
+.service-journals {
+  width: 100%;
+  margin: 0;
+  table-layout: fixed;
+  border-color: transparent;
+  background: transparent;
+  color: rgb(73.2, 78, 81.6);
+  line-height: 1.5;
+}
+
+.service-journals td {
+  width: 50%;
+  padding: 0.4rem 1rem 0.4rem 0;
+  border-color: transparent;
+  background: transparent;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+.service-journals td:nth-child(2) {
+  padding-right: 0;
+  padding-left: 1rem;
+}
+
+@media (max-width: 640px) {
+  .service-journals,
+  .service-journals tbody,
+  .service-journals tr,
+  .service-journals td {
+    display: block;
+    width: 100%;
+  }
+
+  .service-journals td:nth-child(n) {
+    padding: 0.4rem 0;
+  }
+
+  .service-journals td:empty {
+    display: none;
+  }
+}
+
 .page__content .people-list-section > h2 {
   color: rgb(73.2, 78, 81.6);
 }
@@ -2998,6 +3040,11 @@ body.single-page a {
 }
 
 .home-section-embed .service-tags span {
+  color: var(--home-muted);
+  font-size: var(--type-sm);
+}
+
+.home-section-embed .service-journals {
   color: var(--home-muted);
   font-size: var(--type-sm);
 }
